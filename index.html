@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus Optimizer: otimização e limpeza para Windows</title>
+<meta name="description" content="Monitore, limpe e ajuste seu Windows para jogar.">
+<link rel="icon" href="logo.png">
+<style>
+ :root{--fundo:#090e1a;--barra:#0e1526;--cartao:#131d33;--borda:#24345c;--azul:#2563eb;--claro:#3b82f6;--ciano:#22d3ee;--texto:#e5edff;--apagado:#8fa0c2}
+ *{box-sizing:border-box;margin:0}
+ html{scroll-behavior:smooth}
+ body{background:var(--fundo);color:var(--texto);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6}
+ .caixa{max-width:1060px;margin:auto;padding:0 24px}
+ nav{border-bottom:1px solid var(--borda);background:var(--barra);position:sticky;top:0}
+ nav .caixa{display:flex;align-items:center;gap:20px;height:64px}
+ nav img{width:34px}
+ nav strong{margin-right:auto}
+ nav a{color:var(--apagado);text-decoration:none;font-size:.95rem}
+ @media(max-width:600px){nav a{display:none}}
+ .topo{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+ h1{font-size:clamp(2.1rem,5vw,3.2rem);line-height:1.15;margin-bottom:16px}
+ h2{font-size:1.7rem;margin-bottom:24px}
+ section{padding:56px 0}
+ p{color:var(--apagado)}
+ .botao{display:inline-block;margin:28px 0 10px;padding:15px 34px;background:var(--azul);color:#fff;border-radius:8px;text-decoration:none;font-weight:700}
+ .botao:hover,.botao:focus-visible{background:var(--claro)}
+ .janela,.cartao,details{background:var(--cartao);border:1px solid var(--borda);border-radius:12px}
+ .janela{padding:20px}
+ .aneis{display:flex;justify-content:space-around;margin:18px 0}
+ .anel{width:86px;height:86px;border-radius:50%;background:conic-gradient(var(--ciano) calc(var(--v)*1%),var(--borda) 0);display:grid;place-items:center;position:relative;font-weight:700;font-size:.8rem}
+ .anel::before{content:"";position:absolute;inset:9px;background:var(--cartao);border-radius:50%}
+ .anel span{position:relative}
+ small{color:var(--apagado)}
+ .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+ .cartao{padding:22px;border-top:3px solid var(--azul)}
+ details{padding:16px 20px;margin-bottom:10px}
+ summary{cursor:pointer;font-weight:600}
+ ol{padding-left:20px;color:var(--apagado)}
+ footer{border-top:1px solid var(--borda);padding:28px 0;color:var(--apagado);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav><div class="caixa"><img src="logo.png" alt=""><strong>Nexus Optimizer</strong><a href="#recursos">Recursos</a><a href="#instalar">Instalar</a><a href="#duvidas">Dúvidas</a></div></nav>
+<main class="caixa">
+ <div class="topo">
+  <div>
+   <h1>Seu Windows organizado para jogar</h1>
+   <p>Monitore o PC, limpe arquivos, ajuste o sistema e crie perfis para os seus jogos em um só lugar.</p>
+   <a class="botao baixar" href="NexusOptimizer.zip" download>Baixar para Windows</a>
+   <p id="versao"></p>
+  </div>
+  <div class="janela">
+   <strong>Monitor ao vivo</strong>
+   <div class="aneis"><div class="anel" style="--v:32"><span>CPU</span></div><div class="anel" style="--v:58"><span>RAM</span></div><div class="anel" style="--v:46"><span>Disco</span></div></div>
+   <small>Prévia ilustrativa do aplicativo</small>
+  </div>
+ </div>
+ <section id="recursos">
+  <h2>O que você pode fazer</h2>
+  <div class="grade">
+   <div class="cartao"><h3>Jogos</h3><p>Perfis para jogos e reabertura dos aplicativos fechados.</p></div>
+   <div class="cartao"><h3>Monitoramento</h3><p>Processador, memória e disco em tempo real.</p></div>
+   <div class="cartao"><h3>Limpeza</h3><p>Temporários, lixeira e busca de duplicados.</p></div>
+   <div class="cartao"><h3>Debloat</h3><p>Telemetria, recursos de IA e apps pré-instalados.</p></div>
+   <div class="cartao"><h3>Diagnóstico</h3><p>Discos, rede, segurança e relatório do PC.</p></div>
+   <div class="cartao"><h3>Controle</h3><p>Ajustes com opção de desfazer. Arquivos apagados e apps removidos não entram nisso.</p></div>
+  </div>
+ </section>
+ <section id="instalar">
+  <h2>Como instalar</h2>
+  <ol><li>Baixe o arquivo ZIP.</li><li>Clique com o botão direito e escolha Extrair tudo.</li><li>Abra o Nexus Optimizer.exe.</li></ol>
+ </section>
+ <section id="duvidas">
+  <h2>Dúvidas comuns</h2>
+  <details><summary>Vai aumentar meu FPS?</summary><p>Depende do PC. Não prometemos um número: meça antes e depois.</p></details>
+  <details><summary>O Windows mostrou um aviso. Por quê?</summary><p>O programa ainda não tem assinatura digital. Baixe somente por este site.</p></details>
+  <details><summary>O que devo fazer antes de ajustar?</summary><p>Crie um ponto de restauração do Windows e aplique uma mudança por vez.</p></details>
+ </section>
+</main>
+<footer><div class="caixa">Nexus Optimizer. Os resultados variam de um PC para outro.</div></footer>
+<script>
+ // ===== ATUALIZE AQUI A CADA VERSÃO NOVA =====
+ const VERSAO = "0.6";
+ const DATA = "27/12/2026";
+ // ============================================
+ document.getElementById("versao").textContent = `Versão ${VERSAO}, atualizada em ${DATA}`;
+ document.querySelector(".baixar").href = "NexusOptimizer.zip?v=" + VERSAO;
+</script>
+</body>
+</html>
